@@ -3,7 +3,7 @@ name = "SigmaOS-video-codec-libraries"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS video-codec-libraries component - multimedia"
+description = "SigmaOS video-codec-libraries component - backend dispatch"
 
 [lib]
 name = "video_codec_libraries"
