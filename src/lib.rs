@@ -4,6 +4,9 @@ use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
 
+/// Video codec registry, RFC 6381 params, container tags, stream probe.
+pub mod codecs;
+
 /// Locate a backend binary on PATH or in sbin dirs.
 pub fn find_backend(name: &str) -> Option<String> {
     let mut cands = vec![name.to_string()];
