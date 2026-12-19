@@ -1,6 +1,6 @@
 ---
 name: sigmaos-video-codec-libraries-maintenance
-description: Maintain SigmaOS-video-codec-libraries (system): Video Codec Libraries
+description: "Maintain SigmaOS-video-codec-libraries (system): Video Codec Libraries"
 ---
 
 # SigmaOS-video-codec-libraries Maintenance & Parity Skill
