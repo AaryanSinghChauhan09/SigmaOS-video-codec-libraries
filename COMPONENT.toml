@@ -7,7 +7,7 @@ description = "Video Codec Libraries"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-video-codec-libraries"]
 depends_on = []
 
 [maturity]
