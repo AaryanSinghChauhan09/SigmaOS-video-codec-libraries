@@ -1,6 +1,6 @@
 # SigmaOS-video-codec-libraries Component Wiki
 
-Video Codec Libraries
+Video codec libraries — backend-dispatch library for SigmaOS codec components
 
 ## Component contract
 

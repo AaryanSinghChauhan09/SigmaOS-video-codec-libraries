@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-video-codec-libraries
-- **Description:** Video Codec Libraries
+- **Description:** Video codec libraries — backend-dispatch library for SigmaOS codec components
 - **Implementation:** Rust — 4 source file(s), ~661 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

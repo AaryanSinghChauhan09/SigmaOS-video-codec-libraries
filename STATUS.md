@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Video Codec Libraries
+- **Description:** Video codec libraries — backend-dispatch library for SigmaOS codec components
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-video-codec-libraries` · Version `0.1.0` · Kind `multimedia` · Category `Multimedia`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

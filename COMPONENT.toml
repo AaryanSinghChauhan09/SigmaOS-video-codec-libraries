@@ -3,7 +3,7 @@ name = "SigmaOS-video-codec-libraries"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Video Codec Libraries"
+description = "Video codec libraries — backend-dispatch library for SigmaOS codec components"
 upstream = []
 
 [contract]

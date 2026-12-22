@@ -1,6 +1,6 @@
 # SigmaOS-video-codec-libraries
 
-- **Description:** Video Codec Libraries
+- **Description:** Video codec libraries — backend-dispatch library for SigmaOS codec components
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~651 non-empty LOC
 - **Tests:** `tests/` present

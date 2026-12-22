@@ -1,10 +1,10 @@
 # SigmaOS-video-codec-libraries
 
-Video Codec Libraries
+Video codec libraries — backend-dispatch library for SigmaOS codec components
 
 ## Overview
 
-`SigmaOS-video-codec-libraries` — Video Codec Libraries. It follows the fleet-wide
+`SigmaOS-video-codec-libraries` — Video codec libraries — backend-dispatch library for SigmaOS codec components. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
