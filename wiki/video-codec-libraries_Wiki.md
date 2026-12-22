@@ -4,7 +4,7 @@ Video Codec Libraries
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-video-codec-libraries`
 - **Maturity:** Implemented
 - **Language:** rust
 
