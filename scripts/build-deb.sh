@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Video codec libraries — backend-dispatch library for SigmaOS codec components
- Video codec libraries — backend-dispatch library for SigmaOS codec components
+ SigmaOS component: Video codec libraries — backend-dispatch library for SigmaOS codec components
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
