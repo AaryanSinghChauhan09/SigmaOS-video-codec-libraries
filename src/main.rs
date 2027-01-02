@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! video-codec-libraries — multicall CLI over system backend(s).
 use std::env;
 use std::ffi::OsString;
