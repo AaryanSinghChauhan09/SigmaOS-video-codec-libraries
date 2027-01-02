@@ -1,6 +1,7 @@
 ## SigmaOS-video-codec-libraries
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-video-codec-libraries — Development Plan
 - [video-codec-libraries_Wiki](video-codec-libraries_Wiki.md) — SigmaOS-video-codec-libraries Component Wiki
 
 ## Fleet
